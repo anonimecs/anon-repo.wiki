@@ -8,7 +8,7 @@ Create the following directory structure
 What you need to install before starting
 * JDK 1.7.0_40 (install to dev_anon/jdk17)
 * Maven 3.0.5 (install to dev_anon/maven)
-* git 1.9.x (install to dev_anon/git)
+* [git 1.9.x](http://git-scm.com/download/win) (install to dev_anon/git)
 * apache-tomcat 7.0.52 (install to dev_anon/apache-tomcat)
 * eclipse [kepler ee](https://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr2)(install to dev_anon/eclipse)
 
