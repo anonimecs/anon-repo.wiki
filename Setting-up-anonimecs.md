@@ -13,16 +13,27 @@ What you need to install before starting
 * eclipse [kepler ee](https://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr2)(install to dev_anon/eclipse)
 
 ### Installation
-* Set your paths to include the jdk, maven, git
+* Set your paths to include the [jdk, maven, git](https://gist.github.com/abaxsoraszem/1736130501495f7fb32c)
+* Edit your dev_anon\maven\conf\settings.xml maven config to your local repo  
+`<localRepository>c:\dev_anon\m2_repository</localRepository>`
+
 * Test maven: 
+
 `mvn -version`
 
 `Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)`
+
 `Java version: 1.7.0_40, vendor: Oracle Corporation`
 
 * Clone the repo from github to dev_anon/anon-repo
+
 `cd dev_anon/anon-repo`
+
 `git clone https://github.com/anonimecs/anon-repo`
+
+*compile with maven
+
+
 
 * Start eclipse
 * configure your maven in eclipse to use dev_anon/maven
