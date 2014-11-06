@@ -23,3 +23,4 @@ What you need to install before starting
 * Clone the repo from github
 `git clone https://github.com/anonimecs/anon-repo`
 
+* Start eclipse
