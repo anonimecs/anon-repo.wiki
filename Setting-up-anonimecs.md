@@ -17,8 +17,8 @@ What you need to install before starting
 * Test maven: 
 `mvn -version`
 
-Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)
-Java version: 1.7.0_40, vendor: Oracle Corporation
+`Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)`
+`Java version: 1.7.0_40, vendor: Oracle Corporation`
 
 * Clone the repo from github
 `git clone https://github.com/anonimecs/anon-repo`
