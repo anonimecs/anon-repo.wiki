@@ -35,8 +35,19 @@ What you need to install before starting
 *compile with maven
 
 
-
 * Start eclipse
 * configure your maven in eclipse to use dev_anon/maven
 * import existing maven projects from dev_anon/anon-repo
+* create and start the required tomcat runtime
+
+### Starting the application
+* git clone the database project to dev_anon\anon-repo-db
+`git clone https://github.com/anonimecs/anon-repo-db`
+
+* start the network server by
+`c:\dev_anon\anon-repo-db\startDerby.bat`
+
+* start eclipse
+
+
 
