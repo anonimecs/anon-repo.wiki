@@ -11,6 +11,7 @@ What you need to install before starting
 * [git 1.9.x](http://git-scm.com/download/win) (install to dev_anon/git)
 * apache-tomcat 7.0.52 (install to dev_anon/apache-tomcat)
 * eclipse [kepler ee](https://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr2)(install to dev_anon/eclipse)
+* derby 10.4.2 (install to dev_anon\db-derby-10.4.2.0-bin)
 
 ### Installation
 * Set your paths to include the [jdk, maven, git](https://gist.github.com/abaxsoraszem/1736130501495f7fb32c)
