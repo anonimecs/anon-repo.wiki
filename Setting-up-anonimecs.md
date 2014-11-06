@@ -10,7 +10,7 @@ What you need to install before starting
 * Maven 3.0.5 (install to dev_anon/maven)
 * git 1.9.x (install to dev_anon/git)
 * apache-tomcat 7.0.52 (install to dev_anon/apache-tomcat)
-* eclipse kepler (install to dev_anon/eclipse)
+* eclipse [kepler ee](https://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr2)(install to dev_anon/eclipse)
 
 ### Installation
 * Set your paths to include the jdk, maven, git
