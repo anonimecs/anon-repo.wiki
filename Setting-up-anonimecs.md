@@ -18,36 +18,32 @@ What you need to install before starting
 * Edit your dev_anon\maven\conf\settings.xml maven config to your local repo  
 `<localRepository>c:\dev_anon\m2_repository</localRepository>`
 
-* Test maven: 
-
-`mvn -version`
-
-`Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)`
-
+* Test maven:  
+`mvn -version`  
+`Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)`  
 `Java version: 1.7.0_40, vendor: Oracle Corporation`
 
-* Clone the repo from github to dev_anon/anon-repo
-
-`cd dev_anon/anon-repo`
-
+* Clone the repo from github to dev_anon/anon-repo  
+`cd dev_anon/anon-repo`  
 `git clone https://github.com/anonimecs/anon-repo`
 
-*compile with maven
-
+* compile with maven  
+`cd dev_anon/anon-repo/anon-build`  
+`mvn install`
 
 * Start eclipse
-* configure your maven in eclipse to use dev_anon/maven
+* configure eclipse to use dev_anon/maven and not the embedded maven
 * import existing maven projects from dev_anon/anon-repo
-* create and start the required tomcat runtime
+* create the required tomcat runtime
 
 ### Starting the application
-* git clone the database project to dev_anon\anon-repo-db
+* git clone the database project to dev_anon\anon-repo-db  
 `git clone https://github.com/anonimecs/anon-repo-db`
 
 * start the network server by
 `c:\dev_anon\anon-repo-db\startDerby.bat`
 
-* start eclipse
+* start tomcat from eclipse after adding -Dspring.profiles.active=derby_standalone to its startup params
 
 
 
