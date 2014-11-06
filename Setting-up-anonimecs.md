@@ -20,7 +20,11 @@ What you need to install before starting
 `Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)`
 `Java version: 1.7.0_40, vendor: Oracle Corporation`
 
-* Clone the repo from github
+* Clone the repo from github to dev_anon/anon-repo
+`cd dev_anon/anon-repo`
 `git clone https://github.com/anonimecs/anon-repo`
 
 * Start eclipse
+* configure your maven in eclipse to use dev_anon/maven
+* import existing maven projects from dev_anon/anon-repo
+
