@@ -14,7 +14,7 @@ Zum Starten einfach C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat au
 
 ### How to build and start
 * to build run mvn install in /anon-repo/anon-build
-* the artefact in /anon-repo/anon-gui/target/anon-gui-0.1-SNAPSHOT.war can be run
-* just execute anon-repo/anon-gui/src/main/scripts/start.bat
+* the artefact is in /anon-repo/anon-gui/target/assembly/anonimecsFree-bin.zip
+* extract the zip an execute anon-repo/anon-gui/src/main/scripts/start.bat or start.sh
 
-### TODO: package the WAR ans the start script to a downloadable zip, that is reachable on the anonimecs.com website
+
