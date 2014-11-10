@@ -5,5 +5,7 @@ Zum Starten einfach C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat au
 
 ### Features
 - in memory derby database
-- database is created at each start
-- no external connectivity to the database
+- in mem database is created at each start, and is not accessible via JDBC from outside
+- no scheduled executions
+- only one database can be configured
+- max 20 tables can be anonymised
