@@ -1,7 +1,7 @@
 Ideen was die freie Version tun sollte, und wie ist sie zu starten
 
 ### main Klasse: AnonJettyStarter
-Zum Starten einfach C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat ausführen - vorher aber mvn install machen
+Zum Starten einfach C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat ausführen - vorher aber mvn install -P free machen
 
 ### Active Spring profile: free_edition
 
@@ -13,7 +13,7 @@ Zum Starten einfach C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat au
 - max 20 tables can be anonymised
 
 ### How to build and start
-* to build run mvn install in /anon-repo/anon-build
+* to build run "mvn install -P free" in /anon-repo/anon-build
 * the artefact is in /anon-repo/anon-gui/target/assembly/anonimecsFree-bin.zip
 * extract the zip an execute anon-repo/anon-gui/src/main/scripts/start.bat or start.sh
 
