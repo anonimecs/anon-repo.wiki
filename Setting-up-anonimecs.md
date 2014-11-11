@@ -43,7 +43,7 @@ What you need to install before starting
 * start the network server by
 `c:\dev_anon\anon-repo-db\startDerby.bat`
 
-* start tomcat from eclipse after adding -Dspring.profiles.active=derby_standalone to its startup params
+* start tomcat from eclipse after adding -Dspring.profiles.active=enterprise_edition to its startup params
 
 
 
