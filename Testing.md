@@ -14,3 +14,5 @@ Checks the running GUI in the started internet explorer
 Extract the downloaded zips to ~\anon  
 Start the ~\anon\anonimex\startEnterpise.sh or ~\anon\anonimex\startFree.sh
 Checks the running GUI in your browser
+
+## Unit tests
