@@ -16,3 +16,8 @@ Start the ~\anon\anonimex\startEnterpise.sh or ~\anon\anonimex\startFree.sh
 Checks the running GUI in your browser
 
 ## Unit tests
+Unit tests are not executed by default at build time. To run them, you must do the following  
+* create test databases for Oracle and Sybase
+* create and fill the file `/anon-test/src/main/resources/local.test.properties` from `/anon-test/src/main/resources/local.properties.sample`. 
+* run the test from eclipe manually one by one or
+* run all test from maven from anon-build: `mvn -Dskip.tests=false test` 
