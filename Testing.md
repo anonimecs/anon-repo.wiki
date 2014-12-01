@@ -24,5 +24,8 @@ Unit tests are not executed by default at build time. To run them, you must do t
 anon-build project will run the test on all projects, otherwise run the rest for each project
 
 ## GUI tests
+
+* Browser setup here...
+* Test configuration here...
 * run the test via maven (anon-test): `mvn integration-test -DskipITs=false`
 
