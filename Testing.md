@@ -22,3 +22,7 @@ Unit tests are not executed by default at build time. To run them, you must do t
 * run the test from eclipe manually one by one or
 * run all test via maven: `mvn -Dskip.tests=false test`   
 anon-build project will run the test on all projects, otherwise run the rest for each project
+
+## GUI tests
+* run the test via maven (anon-test): `mvn integration-test -DskipITs=false`
+
