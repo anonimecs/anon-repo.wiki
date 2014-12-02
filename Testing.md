@@ -27,8 +27,8 @@ anon-build project will run the test on all projects, otherwise run the rest for
 GUI tests are not executed by default at build time, too (atm). You have to start them manually, while application server is running.
 
 **Setup from scratch**
-* Download pahntomjs [Windows](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-windows.zip) or [OSX](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-macosx.zip)
-*
+* Download pahntomjs here: [Windows](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-windows.zip) or [OSX](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-macosx.zip)
+* Extract to dev_anon/phantomjs
 
 
 * Browser setup here...
