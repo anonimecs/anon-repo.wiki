@@ -29,8 +29,8 @@ GUI tests are not executed by default at build time, too (atm). You have to star
 **Setup from scratch**
 * Download pahntomjs here: [Windows](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-windows.zip) or [OSX](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-macosx.zip)
 * Extract to dev_anon/phantomjs
-`Executable should located here
-Windows: anon_dev\phantomjs\phantomjs.exe
-OSX/Linux: anon_dev/phantomjs/bin/phantomjs`
+* Executable should located here
+`Windows: anon_dev\phantomjs\phantomjs.exe`
+`OSX/Linux: anon_dev/phantomjs/bin/phantomjs`
 * run the test via maven (anon-test): `mvn integration-test -DskipITs=false`
 
