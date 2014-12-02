@@ -32,5 +32,7 @@ GUI tests are not executed by default at build time, too (atm). You have to star
 * Executable should located here
 `Windows: anon_dev\phantomjs\phantomjs.exe`
 `OSX/Linux: anon_dev/phantomjs/bin/phantomjs`
-* run the test via maven (anon-test): `mvn integration-test -DskipITs=false`
+* run the test via script in anon-test: 
+* `Windows: gui-test.bat`
+* `OSX/Linux: gui-test.sh`
 
