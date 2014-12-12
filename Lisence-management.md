@@ -8,3 +8,5 @@
 
 This will create a license.coded file in the license.txt directory
 
+* To decode use `license3j.bat decode --license-file=C:\dev_anon\anon-repo\anon-core\src\main\resources\license.coded --keyring-file="C:\dev_anon\anon-repo\anon-core\src\main\license\anon_pub.gpg"`
+
