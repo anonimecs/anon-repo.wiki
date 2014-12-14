@@ -14,7 +14,7 @@ Done
 
 ### Eclipse 
 
-In order to run the _free _or the _enterprise_ version in Eclipse interchangeably, following must be done
+In order to run the _free_ or the _enterprise_ version in Eclipse interchangeably, following must be done
 
 Free: 
 * anon-gui-> Project Properties ->  Maven -> Active Maven Profiles: enter _free_
