@@ -19,3 +19,7 @@ This will create a license.coded file in the license.txt directory. Joint the li
     company=Free License
     valid-date=2015-04-01
     licenseSignature=owJ4nJvAy8zAxOixTupN/tWbhxhPr0gSz8lMTs0rTnXLzEn1S8xN1fVMz8svSk0JmaBspqyrqwCVVkgDyvNyKYeUpiq4pCYrGJopGBpbGVpaGRgpOLuGKBgZGJrwciXn5xYk5lXauhWlpir4QHTycqXmJmbm2CYmJVboFecXJRZXpeY6pIPE9IDqgdIpmSWZ+Xm2aUBNvFxliTmZKbopiSWptkAzTXUNTHQNDHm5OhkdWRgYmRi0WZlALlORcczLz8vMTU0uds9N8lCwSYRxESbbMXBxCsC82ruPg+Hqaccdpe29d2dymeU/bEqf/d3uz8uPF+YEVESuF3580kH9x62jR22LyoR+vYr+eqBqfYLw7AvOAd/nS+zd4Vkpt/DfU7mEKe9EBP9r5dqURiz4K/lrgSFrhvvSFYqpVoXH3pk9mCHP6/yh67TV9YC+DUlSjjeO1kXpc1z7Z7izQXLqke632zddeRdfnHbFbH5vrL3y37m1TKxtlZsyuo/rt4fN2nzf3DjjKU9Snoyyqmn5Nd1Xa7OEW38vFBL3Sd9mxGpzzPjRnP6VhauKl07RlJWNYhbannitSd1trz/3W66U60e0U0od1+dWzlnZ1Mn9SWPHzLzktCP3uuM+KPHu27Ao2aT+yPLNboZsXQB6jc/k=DCBd
+
+There are 2 license files checked in, one for the free edition and one for the enterprise edition. They are in `/anon-build/License`, and will be placed to the final artifact by a maven build command in `anon-gui/pom.xml`
+
+    
