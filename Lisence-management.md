@@ -12,7 +12,7 @@
 
 `license3j.bat encode --license-file=C:\dev_anon\anon-repo\anon-build\License\free\license.txt --keyring-file="C:\dev_anon\anon-repo\anon-core\src\main\license\anon_priv.gpg" --key="AnonimecsGmbH <anonimecs@gmail.com>" --output=C:\dev_anon\anon-repo\anon-build\License\free\license.coded --password=`
 
-This will create a license.coded file in the license.txt directory. Joint the license in one line, and add it to the license file as licenseSignature. The free license file is then:
+This will create a license.coded file in the license.txt directory. Joint the license from the generated license.coded in one line, and add it to the license file as licenseSignature. The free license file is then:
 
     edition=free
     email=abax.soraszem@gmail.com
