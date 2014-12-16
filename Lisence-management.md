@@ -4,12 +4,13 @@
 * gpg downloaded from https://www.gnupg.org/download/
 * key pair created. key name: `AnonimecsGmbH <anonimecs@gmail.com>`
 * private and public key exported to _/anon-core/src/main/license_
-* to excypt the license files use: 
 
-`cd C:\java_thirdparty\lincense3j-bin`
-
+### Generating new licenses
+* to encrypt the license files use the checked in Eclipse launch configs in `/anon-build/License/launchConfig`
+* set the `license3j.install.dir` to the installation directory, for example `C:\java_thirdparty\lincense3j-bin`
+* EncodeEnterpriseLicense.launch
 `license3j.bat encode --license-file=C:\dev_anon\anon-repo\anon-build\License\enterprise\license.txt --keyring-file="C:\dev_anon\anon-repo\anon-core\src\main\license\anon_priv.gpg" --key="AnonimecsGmbH <anonimecs@gmail.com>" --output=C:\dev_anon\anon-repo\anon-build\License\enterprise\license.coded --password=`
-
+* EncodeFreeLicense.launch
 `license3j.bat encode --license-file=C:\dev_anon\anon-repo\anon-build\License\free\license.txt --keyring-file="C:\dev_anon\anon-repo\anon-core\src\main\license\anon_priv.gpg" --key="AnonimecsGmbH <anonimecs@gmail.com>" --output=C:\dev_anon\anon-repo\anon-build\License\free\license.coded --password=`
 
 This will create a license.coded file in the license.txt directory. Joint the license from the generated license.coded in one line, and add it to the license file as licenseSignature. The free license file is then:
