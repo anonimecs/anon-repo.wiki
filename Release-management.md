@@ -3,6 +3,16 @@
 First of all check in all your changes to `github/anon-repo`. You will also need to make sure, that you 
 have cloned the [deployment repository from github](https://github.com/anonimecs/m2_deploymentRepository)
 
+You need to do following changes manually
+* in `/anon-gui/src/main/resources/log4j.properties` change the log level to INFO
+* ensure the logo and the name of the application is not suppressed in 
+```
+anon-gui/src/main/webapp/components/menuBar.xhtml
+anon-gui/src/main/webapp/pages/security/login.xhtml
+anon-gui/src/main/webapp/resources/images/anonimecs.png
+anon-gui/src/main/webapp/resources/images/anonimecsOrig.png
+```
+
 Test the version
 ```
 cd anon-repo
