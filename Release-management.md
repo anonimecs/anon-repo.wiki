@@ -4,7 +4,7 @@ First of all check in all your changes to `github/anon-repo`. You will also need
 have cloned the [deployment repository from github](https://github.com/anonimecs/m2_deploymentRepository)
 
 You need to do following changes manually
-* check the license file `/anon-build/License/free/license.txt` is still valid for at least 3 months
+* check the license file `/anon-build/License/free/anonlicense.txt` is still valid for at least 3 months. 
 * in `/anon-gui/src/main/resources/log4j.properties` change the log level to INFO
 * ensure the logo and the name of the application is not suppressed in 
 ```
