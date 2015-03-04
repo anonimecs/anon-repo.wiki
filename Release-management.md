@@ -33,6 +33,7 @@ If the above test steps produce an error, fix the error and start anew.
 
 ### If all tests were fine you can proceed with the release.
 
+The release can not be run from the coba, as ssh keys will not work.
 You will need to set up the public-private key [ssh authentication to gitbhub](https://help.github.com/articles/generating-ssh-keys/), as this process only works with the git protocol and not with http or https
 ``` 
 cd anon-repo
