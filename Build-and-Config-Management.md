@@ -1,3 +1,14 @@
+### Maven
+
+Download and install the following files to your local maven repo
+
+http://apache.mirror.digionline.de/tomcat/tomcat-7/v7.0.61/bin/apache-tomcat-7.0.61.zip
+mvn install:install-file -Dfile=/tmp/apache-tomcat-7.0.61.zip -DgroupId=org.apache -DartifactId=tomcat -Dversion=7.0.61 -Dpackaging=zip
+
+http://mirror.serversupportforum.de/apache//db/derby/db-derby-10.11.1.1/db-derby-10.11.1.1-bin.zip
+mvn install:install-file -Dfile=/tmp/db-derby-10.11.1.1-bin.zip -DgroupId=org.apache -DartifactId=derby -Dversion=10.11.1.1 -Dpackaging=zip
+
+
 ### Jenkins Build Server
 
 Go to [https://ci.reicherdt.net](https://ci.reicherdt.net) and login with your personal user.
