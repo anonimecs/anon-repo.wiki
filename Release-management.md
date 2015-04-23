@@ -37,11 +37,11 @@ The release can not be run from the coba, as ssh keys will not work.
 You will need to set up the public-private key [ssh authentication to gitbhub](https://help.github.com/articles/generating-ssh-keys/), as this process only works with the git protocol and not with http or https
 ``` 
 cd anon-repo
-mvn release:prepare -P free
+mvn release:prepare -P release
 ```
 This should do the first step of the release and push the tags to github. On success run the second step 
 ```
-mvn release:perform -P free
+mvn release:perform -P release
 ```
 This will build the release artifacts to the deployment repository `m2_deploymentRepository`, and also push the release tags to github. Now you need to push the created atrefacts to github
 ```
