@@ -4,10 +4,10 @@ Production
 http://www.anonimecs.com
 
 Demo
-http://demo.anonimecs.com/showcase
+http://demo.anonimecs.com/showcase [User:Admin, Password:???]
 
 Build Test
-https://app.reicherdt.net/anon/
+https://app.reicherdt.net/anon/ [Down]
 
 Jenkins 
 https://ci.reicherdt.net
