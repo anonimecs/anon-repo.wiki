@@ -10,10 +10,9 @@ Build Test
 https://app.reicherdt.net/anon/ [Down]
 
 Jenkins 
-https://ci.reicherdt.net
+https://ci.reicherdt.net [502 Bad Gateway]
 
 Production Monitoring
-http://piwick.reicherdt.net/
-
+http://piwick.reicherdt.net/ [502 Bad Gateway]
 
 
