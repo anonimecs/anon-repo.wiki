@@ -1,7 +1,7 @@
 Ideen was die freie Version tun sollte, und wie ist sie zu starten
 
-### main Klasse: AnonJettyStarter
-Zum Starten einfach C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat ausführen - vorher aber mvn install -P free machen
+### main Class: AnonJettyStarter
+To start, call **C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat** you will need to run **mvn install -P free** before
 
 ### Active Spring profile: free_edition
 
