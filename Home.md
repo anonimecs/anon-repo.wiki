@@ -13,6 +13,5 @@ Jenkins
 https://ci.reicherdt.net [502 Bad Gateway]
 
 Production Monitoring
-http://piwick.reicherdt.net/ [502 Bad Gateway]
-
+http://stats.anonimecs.com/ 
 
