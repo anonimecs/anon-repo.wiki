@@ -1,5 +1,3 @@
-Ideen was die freie Version tun sollte, und wie ist sie zu starten
-
 ### main Class: AnonJettyStarter
 To start, call **C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat** you will need to run **mvn install -P free** before
 
@@ -13,7 +11,7 @@ To start, call **C:\dev_anon\anon-repo\anon-gui\src\main\scripts\start.bat** you
 - max 20 tables can be anonymised
 
 ### How to build and start
-* to build run "mvn install -P free" in /anon-repo/anon-build
+* to build run _mvn install -P free_ in /anon-repo/anon-build
 * the artefact is in /anon-repo/anon-gui/target/assembly/anonimecsFree-bin.zip
 * extract the zip an execute anon-repo/anon-gui/src/main/scripts/start.bat or start.sh
 
