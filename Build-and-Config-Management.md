@@ -1,4 +1,4 @@
-### Maven
+### Additional Maven Repo items
 
 Download and install the following files to your local maven repo
 
@@ -42,4 +42,8 @@ Enterprise:
 Eclipse debug session without restarts
 * in the Tomcat settings Overview Tab select _Automatically publish after a build event_
 * in the Tomcat settings Modules Tab edit the anon-gui module, and disable the _Auto Reloading Enabled_
-* 
+
+
+### Command Line
+* mvn clean install -P free
+* or mvn clean install -P enterprise
